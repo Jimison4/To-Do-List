@@ -8,7 +8,7 @@ Ce document constitue le procès-verbal de validation (recette) de l'application
 Toutes les exigences définies dans le [Plan d'Assurance Qualité](file:///d:/Etudes/To-Do%20List/PAQ.md) ont été scrupuleusement respectées :
 - **Règles de codage** : Le code a été refactorisé conformément aux recommandations de style PHP PSR-12.
 - **Séparation des couches** : La vue a été assainie et la logique de persistance a été sécurisée.
-- **Gestion des anomalies** : Toutes les anomalies détectées initialement ont été résolues et documentées dans [tickets_glpi.md](file:///d:/Etudes/To-Do%20List/tickets_glpi.md).
+- **Gestion des anomalies** : Toutes les anomalies détectées initialement ont été résolues et documentées dans [registre_bug.md](file://To-Do%20List/registre_bug.md).
 
 ---
 
@@ -28,20 +28,19 @@ L'ensemble des livrables de qualité logicielle attendus sont disponibles aux em
 | Livrable | Emplacement du Fichier | Description |
 | :--- | :--- | :--- |
 | **Plan d'Assurance Qualité** | [PAQ.md](file:///d:/Etudes/To-Do%20List/PAQ.md) | Définition du cadre méthodologique et des normes. |
-| **Dossier de Conception** | [conception.md](file:///d:/Etudes/To-Do%20List/conception.md) | Architecture 3-tiers, diagrammes UML et schéma DB. |
+| **Dossier de Conception** | [diagramme_UML.md](file:///d:/Etudes/ToDo%20List/diagramme_UML.md) | Architecture 3-tiers, diagrammes UML et schéma DB. |
 | **Script de Base de Données** | [database.sql](file:///d:/Etudes/To-Do%20List/database.sql) | DDL pour l'initialisation de la table MySQL. |
 | **Rapport ISO/IEC 25010** | [iso25010_eval.md](file:///d:/Etudes/To-Do%20List/iso25010_eval.md) | Cartographie et suivi des défauts résolus. |
-| **Plan et Scénarios de Test**| [tests_plan.md](file:///d:/Etudes/To-Do%20List/tests_plan.md) | Spécifications des tests de sécurité, charge et UI. |
+| **Plan et Scénarios de Test**| [cas_scenarios_test.md](file:///d:/Etudes/To-Do%20List/cas_scenarios_test.md) | Spécifications des tests de sécurité, charge et UI. |
 | **Fichier de Test JMeter** | [jmeter_test.jmx](file:///d:/Etudes/To-Do%20List/jmeter_test.jmx) | Script XML de charge pour les tests de performance. |
-| **Rapport JMeter** | [jmeter_report.md](file:///d:/Etudes/To-Do%20List/jmeter_report.md) | Synthèse statistique des temps de réponse. |
+| **Rapport JMeter** | [rapport_JMeter.md](file:///d:/Etudes/To-Do%20List/rapport_JMeter.md) | Synthèse statistique des temps de réponse. |
 | **Configuration SonarQube** | [sonar-project.properties](file:///d:/Etudes/To-Do%20List/sonar-project.properties) | Fichier de propriétés du scanner statique. |
-| **Rapport SonarQube** | [sonarqube_report.md](file:///d:/Etudes/To-Do%20List/sonarqube_report.md) | Analyse de la dette technique et des Code Smells. |
-| **Rapport OWASP ZAP** | [owasp_zap_report.md](file:///d:/Etudes/To-Do%20List/owasp_zap_report.md) | Synthèse de l'audit dynamique de sécurité. |
-| **Gestion des Anomalies** | [tickets_glpi.md](file:///d:/Etudes/To-Do%20List/tickets_glpi.md) | Simulation du registre d'incidents GLPI. |
-| **Rapport ITIL** | [itil_simulation.md](file:///d:/Etudes/To-Do%20List/itil_simulation.md) | Simulation Incidents / Problèmes / Changements (RFC). |
-| **Rapport CMMI** | [cmmi_evaluation.md](file:///d:/Etudes/To-Do%20List/cmmi_evaluation.md) | Évaluation des 5 niveaux de maturité. |
-| **Instructions GitHub** | [github_instructions.md](file:///d:/Etudes/To-Do%20List/github_instructions.md) | Guide pas-à-pas pour Git/GitHub, les Issues, les PR et la CI/CD. |
-| **Rapport final qualité** | [validation_finale.md](file:///d:/Etudes/To-Do%20List/validation_finale.md) | Recette et structure de la présentation orale. |
+| **Rapport SonarQube** | [rapport_sonarqube.md](file:///d:/Etudes/To-Do%20List/rapport_sonarqube_.md) | Analyse de la dette technique et des Code Smells. |
+| **Rapport OWASP ZAP** | [rapport_owasp_zap.md](file:///d:/Etudes/To-Do%20List/rapport_owasp_zap.md) | Synthèse de l'audit dynamique de sécurité. |
+| **Gestion des Anomalies** | [registre_bug.md](file:///d:/Etudes/To-Do%20List/registre_bug.md) | Simulation du registre d'incidents GLPI. |
+| **Rapport ITIL** | [cas_scenarios_test.md](file:///d:/Etudes/To-Do%20List/rapport_ITIL.md) | Simulation Incidents / Problèmes / Changements (RFC). |
+| **Rapport CMMI** | [rapport_cmmi.md](file:///d:/Etudes/To-Do%20List/rapport_cmmi.md) | Évaluation des 5 niveaux de maturité. |
+| **Rapport final qualité** | [rapport_finale_qualite_log.md](file:///d:/Etudes/To-Do%20List/rapport_finale_qualite_log.md) | Recette et structure de la présentation orale. |
 
 ---
 
